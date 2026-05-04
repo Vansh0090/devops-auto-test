@@ -1,0 +1,12 @@
+name: My First Pipeline
+
+on: [push]
+
+jobs:
+  run-my-automation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello to the Server
+        run: echo "Boom! My first DevOps pipeline is alive!"
+      - name: Show what computer GitHub gave me
+        run: uname -a
